@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポートフォリオ | sousakunikki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #1a2e28; /* Deep Forest Green */
+            --box-bg-color: rgba(13, 23, 20, 0.7);
+            --accent-color: #80b3ff; /* Soft Blue from character */
+            --text-color: #e0e6e3; /* Off-white, soft */
+            --heading-color: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            background-image: radial-gradient(circle at top left, rgba(128, 179, 255, 0.1), transparent 40%);
+        }
+
+        h1, h2, h3 {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            color: var(--heading-color);
+        }
+        
+        .accent-text {
+            color: var(--accent-color);
+        }
+
+        .content-box {
+            background: var(--box-bg-color);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(128, 179, 255, 0.2);
+            border-radius: 1rem; /* More rounded */
+            transition: all 0.3s ease-in-out;
+        }
+
+        .content-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(128, 179, 255, 0.3);
+            border-color: var(--accent-color);
+        }
+        
+        /* Scroll Animation */
+        .reveal {
+            position: relative;
+            transform: translateY(80px);
+            opacity: 0;
+            transition: 0.8s all ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- メインコンテンツ -->
+    <div class="container mx-auto max-w-5xl px-4 py-8 md:py-16">
+
+        <!-- ヘッダーセクション -->
+        <header class="text-center mb-16 md:mb-24 reveal">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                AIと僕らの創作日記
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">
+                ものづくりとテクノロジーの探求
+            </p>
+        </header>
+
+        <!-- About Me セクション -->
+        <section id="about" class="mb-16 md:mb-24 reveal">
+            <div class="content-box p-8 md:p-12">
+                <div class="md:flex md:items-center md:gap-12">
+                    <div class="md:w-1/3 text-center mb-6 md:mb-0 flex-shrink-0">
+                        <img src="channels4_profile.jpg" onerror="this.onerror=null;this.src='https://placehold.co/200x200/1a2e28/80b3ff?text=IMAGE';" alt="プロフィール写真" class="rounded-full w-40 h-40 mx-auto object-cover border-4" style="border-color: var(--accent-color);">
+                        <p class="text-2xl font-bold mt-4 text-white">sousakunikki</p>
+                        <p class="text-gray-400">26歳 / 会社員</p>
+                    </div>
+                    <div class="md:w-2/3 text-gray-300 space-y-4 mt-6 md:mt-0">
+                        <h2 class="text-3xl font-bold mb-4 text-left">はじめまして</h2>
+                        <p>2025年8月より、副業と自身のスキルアップを目的に活動を開始しました。</p>
+                        <p>現在は製造業にて、製品の組立から設備保全（機械・電気）、FA機器の通信関連まで幅広く担当。現場での課題解決に日々取り組む中で、より柔軟で効率的なアプローチを模索したいという思いが強くなりました。</p>
+                        <p>10歳の頃にPCを自作して以来、16年以上にわたりハードウェア・ソフトウェアに親しんでいます。新しい技術への探求心が強く、常に挑戦し続けることを信条としています。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- スキルセクション -->
+        <section id="skills" class="mb-16 md:mb-24 reveal">
+            <h2 class="text-3xl font-bold mb-8 text-center">できること</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="content-box p-6 text-center">
+                    <h3 class="text-xl font-bold mb-4">製造・保全スキル</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>製品組立</li>
+                        <li>設備保全（機械・電気）</li>
+                        <li>FA機器通信</li>
+                    </ul>
+                </div>
+                <div class="content-box p-6 text-center">
+                    <h3 class="text-xl font-bold mb-4">PC & ソフトウェア</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>自作PC組立（16年）</li>
+                        <li>動画編集 (Premiere Pro)</li>
+                        <li>ハードウェア全般</li>
+                    </ul>
+                </div>
+                <div class="content-box p-6 text-center">
+                    <h3 class="text-xl font-bold mb-4">プログラミング & AI</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>Pythonによるアプリ開発</li>
+                        <li>業務効率化ツール作成</li>
+                        <li>AI技術 基礎知識</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- PC Environment & Portfolio Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 mb-16 md:mb-24">
+            <!-- ポートフォリオセクション（実績） -->
+            <section id="portfolio" class="reveal lg:col-span-3">
+                 <h2 class="text-3xl font-bold mb-8 text-center">制作できるもの</h2>
+                <div class="content-box p-8 h-full">
+                    <ul class="space-y-4">
+                        <li><strong class="accent-text">Python 業務効率化ツール:</strong><br>データ入力やファイル整理の自動化ツールを開発します。</li>
+                        <li><strong class="accent-text">プロモーションビデオ編集:</strong><br>Premiere Proを使用し、カット・テロップ・BGM挿入等に対応します。</li>
+                        <li><strong class="accent-text">AI技術を活用したアプリ試作:</strong><br>APIを利用したチャットボット等のプロトタイプを制作します。</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- 制作環境セクション -->
+            <section id="environment" class="reveal lg:col-span-2">
+                <h2 class="text-3xl font-bold mb-8 text-center">PC環境</h2>
+                <div class="content-box p-8 h-full flex flex-col justify-center">
+                    <div class="space-y-4 text-center">
+                        <div>
+                            <p class="text-sm text-gray-400">CPU</p>
+                            <p class="font-semibold text-lg text-white">Core i5 14400F</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-400">GPU</p>
+                            <p class="font-semibold text-lg text-white">RTX 5060 Ti</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-400">VRAM</p>
+                            <p class="font-semibold text-lg text-white">16 GB</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- YouTube Channel Section -->
+        <section id="youtube" class="mb-16 md:mb-24 reveal">
+            <h2 class="text-3xl font-bold mb-8 text-center">YouTubeチャンネル</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="content-box p-2"><iframe class="w-full aspect-video rounded-lg" src="https://www.youtube.com/embed/k0gLjwzY-mI" title="YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                <div class="content-box p-2"><iframe class="w-full aspect-video rounded-lg" src="https://www.youtube.com/embed/VQCTGR2TlhE" title="YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                <div class="content-box p-2"><iframe class="w-full aspect-video rounded-lg" src="https://www.youtube.com/embed/BPgaWG2Io9s" title="YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- フッター -->
+    <footer class="text-center py-8 mt-8 border-t" style="border-color: rgba(128, 179, 255, 0.2);">
+        <p class="text-gray-400">ご興味を持っていただけましたら、クラウドワークスからお気軽にご連絡ください。</p>
+        <p class="text-gray-500 text-sm mt-4">&copy; 2025 sousakunikki. All Rights Reserved.</p>
+    </footer>
+    
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100; // Start animation sooner
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                } else {
+                    reveals[i].classList.remove("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // To check the elements on page load
+        reveal();
+    </script>
+
+</body>
+</html>
